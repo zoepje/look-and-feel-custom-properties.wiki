@@ -1,7 +1,7 @@
 Ik heb in css gebruik gemaakt van custom properties en deze gedefenieerd in de :root. Ik heb variabelen voor:
 
 * [Font](https://github.com/zoepje/look-and-feel-custom-properties/wiki/Custom-properties#font)
-* Kleur
+* [Kleur](https://github.com/zoepje/look-and-feel-custom-properties/wiki/Custom-properties#kleur)
 
 
 ## Font
@@ -45,15 +45,17 @@ header:hover{
 }
 
 .medium{
-	font-size: var(--headingSize2);
+  font-size: var(--headingSize2);
 }
 
 .groot{
-	font-size: var(--headingSize1);
+  font-size: var(--headingSize1);
 }
 
 .klein{
-	font-size: var(--smallFontsize);
+  font-size: var(--smallFontsize);
 }
 
 ```
+
+## Kleur
