@@ -18,6 +18,7 @@ Ik heb in css gebruik gemaakt van custom properties en deze gedefenieerd in de :
 
 ```
 
+### Font family
 Ik maak gebruik van een primary font en een secondary font voor verschillende onderdelen van mijn website. De body maakt gebruik van de primary font en de navigatie maakt gebruik van de secondary font. Dit heb ik op deze manier toegepast.
 
 ```
@@ -30,3 +31,29 @@ nav {
 }
 ```
 
+### Font size
+Ik heb gebruik gemaakt van verschillende font sizes. Dit heb ik op deze manier toegepast.
+
+```
+header{
+  font-size: var(--headingFontsize3);
+  transition: 1s;
+}
+
+header:hover{
+  font-size: var(--headingSize1);
+}
+
+.medium{
+	font-size: var(--headingSize2);
+}
+
+.groot{
+	font-size: var(--headingSize1);
+}
+
+.klein{
+	font-size: var(--smallFontsize);
+}
+
+```
