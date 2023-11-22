@@ -59,3 +59,40 @@ header:hover{
 ```
 
 ## Kleur
+Voor de site maak ik gebruik van een kleuren palet. Deze kleuren heb ik gedefenieerd in de root. En de variabelen gebruikt in mijn css.
+
+```
+:root{
+  --primaryColor: #388087;
+  --secondaryColor: #c2edce;
+  --lightColor100: #ffffff;
+  --lightColor200: #f6f6f2;
+  --lightCoror300: #f5f5dc;
+  --darkColor100: #000000;
+}
+
+body{
+  background-color:var(--secondaryColor);
+}
+
+h2:hover{
+  color: var(--lightColor200);
+}
+
+h3:hover{
+  color: var(--primaryColor);
+}
+
+nav{
+  background-color: var(--primaryColor);
+}
+
+nav a{
+  color:var(--lightColor100);
+}
+
+nav a:hover{
+  color: var(--lightCoror300);
+}
+```
+
