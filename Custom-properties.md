@@ -5,7 +5,7 @@ Ik heb in css gebruik gemaakt van custom properties en deze gedefenieerd in de :
 
 
 ## Font
-```
+```CSS
 :root{
    --primaryFont: system-ui, -apple-system, Roboto, 'Open Sans', sans-serif;
    --secondaryFont: system-ui, -apple-system, Verdana, sans-serif;
@@ -21,7 +21,7 @@ Ik heb in css gebruik gemaakt van custom properties en deze gedefenieerd in de :
 ### Font family
 Ik maak gebruik van een primary font en een secondary font voor verschillende onderdelen van mijn website. De body maakt gebruik van de primary font en de navigatie maakt gebruik van de secondary font. Dit heb ik op deze manier toegepast.
 
-```
+```CSS
 body{
   font-family: var(--primaryFont);
 }
@@ -34,7 +34,7 @@ nav {
 ### Font size
 Ik heb gebruik gemaakt van verschillende font sizes. Dit heb ik op deze manier toegepast.
 
-```
+```CSS
 header{
   font-size: var(--headingFontsize3);
   transition: 1s;
@@ -61,7 +61,7 @@ header:hover{
 ## Kleur
 Voor de site maak ik gebruik van een kleuren palet. Deze kleuren heb ik gedefenieerd in de root. En de variabelen gebruikt in mijn css.
 
-```
+```CSS
 :root{
   --primaryColor: #388087;
   --secondaryColor: #c2edce;
